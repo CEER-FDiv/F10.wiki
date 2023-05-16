@@ -3,7 +3,7 @@
      Table 1: Group members
 |Sl.No|Name|Hobbies|Photo|
 |-----|----|-------|-----|
-|1|Sanika C|||
+|1|Sanika C|Reading books||
 |2|Shraddha S|||
 |3|Mandar G|||
 |4|Vedant K|Gaming/Coding||
