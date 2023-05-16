@@ -5,5 +5,5 @@
 |-----|----|-------|-----|
 |1|Sanika C|Reading books||
 |2|Shraddha S|||
-|3|Mandar G|||
+|3|Mandar G|Sketching,watching Sci-Fic movies/series||
 |4|Vedant K|Gaming/Coding||
