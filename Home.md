@@ -7,5 +7,5 @@
 |-----|----|-------|-----|------|-------|
 |1|Sanika C|Reading books|02FE22BEC080|8149391565|<img src="https://github.com/CEER-FDiv/F10/blob/main/711012e7-9990-46ba-8cf7-975a4edab1ba.jpg" width=400 length=400>|
 |2|Shraddha S|Painting,Collecting stamps|02FE22BEC091|7204955278|<img src="https://github.com/CEER-FDiv/F10/blob/main/239282271-20b1ef69-b380-428c-8cee-3c0940e881e2.jpg">|
-|3|Mandar G|Sketching,watching Sci-Fic movies/series|02FE22BCS051|8088342018||
+|3|Mandar G|Sketching,watching Sci-Fic movies/series|02FE22BCS051|8088342018|<img src="https://github.com/CEER-FDiv/F10/blob/main/mandar.jpg" width=400 length=400>|
 |4|Vedant K|Gaming/Coding|02FE22BCS172|6363816784||
