@@ -1,9 +1,11 @@
 ## Group Details
+     
+     Mentor:Prof.Tushar Birje
      Group name: F-10
      Table 1: Group members
-|Sl.No|Name|Hobbies|Photo|
-|-----|----|-------|-----|
-|1|Sanika C|Reading books||
-|2|Shraddha S|Painting,Collecting stamps||
-|3|Mandar G|Sketching,watching Sci-Fic movies/series||
-|4|Vedant K|Gaming/Coding||
+|Sl.No|Name|Hobbies|USN|Phone number|Photo|
+|-----|----|-------|-----|------|-------|
+|1|Sanika C|Reading books|02FE22BEC080|8149391565||
+|2|Shraddha S|Painting,Collecting stamps|02FE22BEC091|7204955278||
+|3|Mandar G|Sketching,watching Sci-Fic movies/series|02FE22BCS051|8088342018||
+|4|Vedant K|Gaming/Coding|02FE22BCS172|6363816784||
